@@ -1,0 +1,37 @@
+{
+  "business": "Tacos Puro Jalisco",
+  "vertical": "restaurant",
+  "category": "Taqueria",
+  "city": "Pomona CA",
+  "slug": "tacos-puro-jalisco",
+  "art_direction": "Ocean grill seafood; condensed coastal type",
+  "theme_key": "ocean-grill",
+  "layout_variant": 2,
+  "colors": {
+    "ink": "#0B1C2C",
+    "paper": "#F4F7FA",
+    "accent": "#0EA5E9",
+    "secondary": "#F97316"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(909) 461-3330",
+    "address": "794 E Mission Blvd, Pomona CA 91766",
+    "email": "tacospurojaliscopomona@gmail.com"
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
